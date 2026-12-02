@@ -3,7 +3,7 @@
 #   docker build -t parla:voice --build-arg INSTALL_VOICE=1 .                 # + ffmpeg, faster-whisper, piper
 #   docker build -t parla:byok --build-arg INSTALL_PROVIDERS=1 .               # + anthropic SDK (Claude)
 #   docker build -t parla:baked --build-arg BAKE_EMBED_DIR=/opt/embeddings .  # embedding model (~1.2 GB) baked in
-FROM python:3.12-slim
+FROM python:3.15-slim
 
 ARG INSTALL_VOICE=0
 ARG INSTALL_PROVIDERS=0
